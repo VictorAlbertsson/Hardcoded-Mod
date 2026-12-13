@@ -1,0 +1,13 @@
+# The Hardcoded modpack's own mod entry. It holds no code: NeoForge's "lowcodefml" loader only registers the mod, so
+# the pack's own namespace, "hardcoded" (the KubeJS items, the Journal of Secrets inside the Akashic Tome), shows the
+# display name "Hardcoded" wherever a mod's name is shown. Rebuild the jar with ../../build.ps1 after a change.
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "hardcoded"
+version = "1.0.0"
+displayName = "Hardcoded"
+authors = "ShadowLeague"
+description = '''The Hardcoded modpack. Its own items, recipes and the Journal of Secrets are listed under this name.'''
