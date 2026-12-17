@@ -1,0 +1,13 @@
+{
+  "hardcoded.nexus.search": "Search the Nexus",
+  "hardcoded.nexus.clear": "Put the crafting grid into the Nexus",
+  "hardcoded.nexus.records": "%s of %s records used",
+  "hardcoded.nexus.sort.name": "Sorted by name",
+  "hardcoded.nexus.sort.name.icon": "Az",
+  "hardcoded.nexus.sort.count": "Sorted by count",
+  "hardcoded.nexus.sort.count.icon": "#",
+  "hardcoded.nexus.sort.mod": "Sorted by mod",
+  "hardcoded.nexus.sort.mod.icon": "@",
+  "hardcoded.nexus.sort.ascending": "Ascending",
+  "hardcoded.nexus.sort.descending": "Descending"
+}
