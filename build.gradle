@@ -23,9 +23,19 @@ neoForge {
     }
 }
 
+repositories {
+    maven {
+        url = "https://maven.blamejared.com/"
+        content { includeGroup "mezz.jei" }
+    }
+}
+
 dependencies {
     // Hexal (the Mote Nexus) and Hex Casting, compiled against the pack's own jars. Never bundled: the pack has them.
     compileOnly files("../mods/${hexal_jar}", "../mods/${hexcasting_jar}")
+    // JEI's API, for the Mod Recipe Book fix (src/main/java/com/hardcoded/mixin/client/).
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
 }
 
 tasks.named('processResources', ProcessResources).configure {

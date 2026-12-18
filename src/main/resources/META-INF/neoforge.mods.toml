@@ -1,10 +1,13 @@
 # The Hardcoded modpack's own mod. The pack's namespace, "hardcoded" (the KubeJS items, the Cryptic Journal inside the
 # Akashic Tome), shows the display name "Hardcoded" wherever a mod's name is shown, and the mod holds the pack's own
-# code: so far, the Mote Nexus terminal. Values in ${} come from ../../../../gradle.properties; build with
-# ../../../../build.ps1.
+# code: the Mote Nexus terminal, and fixes to other mods (mixins, listed in hardcoded.mixins.json). Values in ${}
+# come from ../../../../gradle.properties; build with ../../../../build.ps1.
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="${mod_license}"
+
+[[mixins]]
+config="hardcoded.mixins.json"
 
 [[mods]]
 modId="${mod_id}"

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hardcoded.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BiolithReplacementOrderMixin",
+    "BronzeTierMixin"
+  ],
+  "client": [
+    "client.JeiRecipeLookupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
