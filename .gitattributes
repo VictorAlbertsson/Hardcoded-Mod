@@ -1,4 +1,7 @@
-* text=auto
-/gradlew text eol=lf
+# Text files are LF, both in the repository and in the working folder, whatever core.autocrlf says (it is true on
+# the Windows PC this is developed on, which otherwise makes Git warn that LF will be replaced by CRLF).
+* text=auto eol=lf
+# Windows batch files need CRLF.
 *.bat text eol=crlf
 *.jar binary
+*.png binary
